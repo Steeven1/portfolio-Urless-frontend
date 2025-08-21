@@ -1,0 +1,12 @@
+:host {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 8fr auto;
+  gap: 0.5rem;
+  grid-template-areas:
+    "nav"
+    "main"
+    "footer";
+  background-color: blue;
+}

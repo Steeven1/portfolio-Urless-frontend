@@ -1,0 +1,16 @@
+.link-list__layout{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+    gap: 1rem;
+}
+
+.card{
+    border-radius: 8px;
+    padding: 0.1rem;
+}
+
+.card__footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

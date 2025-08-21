@@ -1,0 +1,16 @@
+:host {
+  grid-area: footer;
+  height: 100%;
+  padding: 0.3rem 0.5rem;
+  border-top: 2px solid blue;
+    /* Borde básico */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    /* Sombra para profundidad */
+}
+
+footer {
+
+  & p {
+    font-family: "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  }
+}
